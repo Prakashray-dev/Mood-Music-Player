@@ -1,0 +1,10 @@
+[
+  { "mood": "happy", "title": "Happy Song 1", "url": "/songs/happy1.mp3" },
+  { "mood": "happy", "title": "Happy Song 2", "url": "/songs/happy2.mp3" },
+  { "mood": "sad", "title": "Sad Song 1", "url": "/songs/sad1.mp3" },
+  { "mood": "sad", "title": "Sad Song 2", "url": "/songs/sad2.mp3" },
+  { "mood": "romantic", "title": "Romantic Song 1", "url": "/songs/romantic1.mp3" },
+  { "mood": "romantic", "title": "Romantic Song 2", "url": "/songs/romantic2.mp3" },
+  { "mood": "energetic", "title": "Energetic Song 1", "url": "/songs/energetic1.mp3" },
+  { "mood": "energetic", "title": "Energetic Song 2", "url": "/songs/energetic2.mp3" }
+]
